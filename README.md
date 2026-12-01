@@ -101,7 +101,7 @@ Earlier analysis work: [IPL](https://github.com/vishnumutha1410/ipl-analysis) (1
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-mutha-5187942b9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnuvardhanmutha)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishnumutha1410)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnumutha1410@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-22D3A7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vishnumutha1410.github.io/portfolio)
