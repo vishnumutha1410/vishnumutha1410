@@ -17,7 +17,7 @@
 
 I'm a **Data Engineer** in Austin, TX. I build batch and streaming pipelines, and the checks that prove they're right: PySpark on tens of millions of rows, change data capture through Kafka, dbt on Snowflake, Airflow, and CI on every push.
 
-M.S. in Data Analytics from Webster University (2026), B.Tech in Computer Science. Before that I spent two years as a data engineer at Vivify Healthcare, building ETL pipelines for patient-monitoring data.
+Finishing my M.S. in Data Analytics at Webster University (Dec 2026), after a B.Tech in Computer Science. Before grad school I spent two years as a data engineer at Vivify Healthcare, building ETL pipelines for patient-monitoring data.
 
 <br/>
 
