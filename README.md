@@ -6,7 +6,7 @@
 <!-- ====== HEADER / TYPING ANIMATION ====== -->
 <div align="center">
   <a href="https://github.com/vishnumutha1410">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Vishnu+Vardhan+Mutha;Data+Engineer+%26+Data+Analyst;Turning+raw+data+into+actionable+insights" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Vishnu+Vardhan+Mutha;Data+Engineer;Batch%2C+streaming+and+the+tests+that+prove+them" alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,68 +15,61 @@
 <!-- ====== ABOUT ====== -->
 ## About Me
 
-I'm a **Data Engineer & Data Analyst** focused on building reliable data pipelines and turning raw data into clear, actionable insights. I'm currently pursuing my **MS in Computer Science (Data Analytics)** at Webster University, building on a BTech in Computer Science.
+I'm a **Data Engineer** in Austin, TX. I build batch and streaming pipelines, and the checks that prove they're right: PySpark on tens of millions of rows, change data capture through Kafka, dbt on Snowflake, Airflow, and CI on every push.
 
-I work across the full data pipeline — from cleaning and modeling data, to transforming it, to presenting results that people can act on.
-
-- 🔭 Currently building end-to-end data projects across analytics and engineering
-- 🌱 Deepening my skills in **ETL pipelines, Snowflake, and data modeling**
-- 📊 I've analyzed 180,000+ IPL ball-by-ball records and 8,800+ Netflix titles
-- 🎓 Google Data Analytics certified
-- 💬 Ask me about Python, SQL, data warehousing, or dashboards
+M.S. in Data Analytics from Webster University (2026), B.Tech in Computer Science. Before that I spent two years as a data engineer at Vivify Healthcare, building ETL pipelines for patient-monitoring data.
 
 <br/>
 
 <!-- ====== TECH STACK ====== -->
 ## Tech Stack
 
-**Languages & Data**
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Data Engineering & Cloud**
+**Processing & Streaming**
+
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Debezium](https://img.shields.io/badge/Debezium-91D443?style=for-the-badge&logo=debezium&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+
+**Warehouse & Modelling**
 
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL%20Pipelines-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Analytics & Visualization**
+**Orchestration, Cloud & DevOps**
 
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS%20S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**Serving & BI**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-**Machine Learning**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 <br/>
 
 <!-- ====== FEATURED PROJECTS ====== -->
 ## Featured Projects
 
-| Project | Description | Tech |
+| Project | What it does | Tech |
 |---|---|---|
-| **[IPL Data Analysis](https://github.com/vishnumutha1410/ipl-analysis)** | End-to-end EDA on 13 seasons of IPL data (180,000+ ball-by-ball records) — batting, bowling, team & venue trends, with 6 publication-ready visualizations. | Python · Pandas · Matplotlib · Seaborn |
-| **[Netflix Content Analysis](https://github.com/vishnumutha1410/netflix-analysis)** | Analyzed 8,800+ Netflix titles to surface trends in content type, genres, countries & ratings. Full EDA pipeline published on GitHub. | Python · Pandas · Seaborn |
-| **[Fake News Detection](https://github.com/vishnumutha1410/fake-news-detection)** | Supervised ML models classifying news as real or fake using TF-IDF text features, tuned for precision & recall. | Python · NLP · Scikit-learn |
-| **[Driver Drowsiness Detection](https://github.com/vishnumutha1410/driver-drowsiness-detection)** | Real-time driver monitoring using CNN models on eye-blink patterns and head movement, with an alert mechanism. | Python · OpenCV · CNN |
+| **[NYC Trip Platform](https://github.com/vishnumutha1410/nyc-trip-platform)** | 41.2M taxi trips through PySpark into Snowflake, plus CDC from Postgres via Debezium and Kafka. Bad rows quarantined with the rule they failed (3.59%), SCD Type 2 history, and a chaos test that kills the consumer mid-stream: 0 lost, 0 duplicated. 63 dbt tests. | PySpark · S3 · Snowflake · dbt · Kafka · Debezium · Airflow · GitHub Actions |
+| **[AgentOps](https://github.com/vishnumutha1410/AgentOps)** | Analytics for AI agent usage: cost, failures and latency by model, agent and team. 100K requests through an S3 data lake into a dbt star schema, served by a FastAPI service and a Streamlit dashboard on Render. | S3 · Snowflake · dbt · FastAPI · Streamlit · Airflow · Docker |
+| **[Wildfire Risk Pipeline](https://github.com/vishnumutha1410/wildfire-risk-pipeline)** | Hourly ELT from the Open-Meteo API into Snowflake. dbt scores wildfire risk 0 to 100 and classifies PM2.5 into WHO/EPA bands, with tests that block bad rows. | Python · Snowflake · dbt · Airflow · Docker |
+
+Earlier analysis work: [IPL](https://github.com/vishnumutha1410/ipl-analysis) (180K+ ball-by-ball records) and [Netflix](https://github.com/vishnumutha1410/netflix-analysis) (8,800+ titles).
 
 <br/>
 
@@ -118,6 +111,6 @@ I work across the full data pipeline — from cleaning and modeling data, to tra
 <br/>
 
 <div align="center">
-  <i>Open to roles in Data Engineering and Data Analytics. Let's build something with data.</i>
+  <i>Open to data engineering roles.</i>
 </div>
 
